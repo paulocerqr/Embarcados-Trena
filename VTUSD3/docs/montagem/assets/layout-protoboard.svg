@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f8fafc"/>
+  <text x="600" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#0f172a">Organização esquemática da protoboard</text>
+  <text x="600" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#475569">Visão de cima · fora de escala · posições aproximadas</text>
+
+  <!-- breadboard -->
+  <rect x="50" y="85" width="1100" height="560" rx="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="50" y="325" width="1100" height="42" fill="#e2e8f0"/>
+
+  <!-- rails -->
+  <line x1="80" y1="110" x2="1120" y2="110" stroke="#dc2626" stroke-width="4"/>
+  <line x1="80" y1="132" x2="1120" y2="132" stroke="#ea580c" stroke-width="4"/>
+  <line x1="80" y1="154" x2="1120" y2="154" stroke="#111827" stroke-width="4"/>
+  <text x="90" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#991b1b">5 V</text>
+  <text x="145" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#9a3412">3,3 V</text>
+  <text x="215" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">GND</text>
+
+  <line x1="80" y1="600" x2="1120" y2="600" stroke="#dc2626" stroke-width="4"/>
+  <line x1="80" y1="622" x2="1120" y2="622" stroke="#ea580c" stroke-width="4"/>
+  <line x1="80" y1="644" x2="1120" y2="644" stroke="#111827" stroke-width="4"/>
+  <text x="90" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#991b1b">5 V</text>
+  <text x="145" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#9a3412">3,3 V</text>
+  <text x="215" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">GND</text>
+
+  <!-- ESP32 -->
+  <rect x="95" y="190" width="235" height="340" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <rect x="95" y="190" width="235" height="40" rx="12" fill="#dbeafe"/>
+  <text x="212" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">ESP32 DevKit</text>
+  <rect x="70" y="330" width="25" height="55" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+  <text x="82" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#475569">USB</text>
+  <text x="212" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">antena livre</text>
+  <text x="212" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">não cobrir com fios</text>
+
+  <!-- HC-SR04 -->
+  <rect x="880" y="125" width="215" height="125" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="987" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">HC-SR04</text>
+  <circle cx="930" cy="195" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <circle cx="1010" cy="195" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="930" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#334155">T</text>
+  <text x="1010" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#334155">R</text>
+  <line x1="1095" y1="195" x2="1155" y2="195" stroke="#16a34a" stroke-width="3"/>
+  <polygon points="1155,195 1145,189 1145,201" fill="#16a34a"/>
+  <text x="1128" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#166534">para o alvo</text>
+
+  <!-- OLED -->
+  <rect x="750" y="240" width="200" height="105" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <rect x="765" y="255" width="170" height="65" rx="6" fill="#1e293b"/>
+  <text x="850" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#e2e8f0">OLED SSD1306</text>
+  <text x="850" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">0,96" I²C · 3,3 V</text>
+
+  <!-- BMP280 -->
+  <rect x="750" y="415" width="200" height="95" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="850" y="447" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">BMP280</text>
+  <text x="850" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#475569">3,3 V · I²C 0x76/0x77</text>
+  <text x="850" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#991b1b">longe do regulador/buzzer</text>
+
+  <!-- Buzzer -->
+  <rect x="455" y="430" width="180" height="115" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="545" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Buzzer + driver</text>
+  <circle cx="505" cy="495" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="505" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#334155">BZ</text>
+  <rect x="550" y="480" width="55" height="35" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="577" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#92400e">NPN</text>
+  <text x="545" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#475569">1k na base · 1N4148 se magnético</text>
+
+  <!-- botão -->
+  <rect x="300" y="490" width="115" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="357" y="518" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Botão</text>
+  <text x="357" y="538" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#475569">GPIO27 → GND</text>
+
+  <!-- notas -->
+  <text x="70" y="690" font-family="Arial, sans-serif" font-size="13" fill="#334155">Conferir a continuidade dos trilhos: muitas protoboards têm o trilho de alimentação interrompido no meio.</text>
+  <text x="700" y="690" font-family="Arial, sans-serif" font-size="13" fill="#991b1b">Não apoiar o sensor no buzzer nem prender fios na frente dos transdutores.</text>
+</svg>
